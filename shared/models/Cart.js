@@ -26,7 +26,7 @@ export class Cart {
   }
 
   get itemCount() {
-    return this.items.reduce((sum, item) => sum + item.quantity, 0);
+    return this.items.length;
   }
 
   getPricingSummary(taxRate = 0) {
